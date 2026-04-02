@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.hnav1 {
+    padding:10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hnav12 {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.hnav2 {
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.hnav2 ul {
+    margin-top:5px;
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+.main {
+    height: 100vh;
+    background-image: url("tulipswall.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+
+}
+
+.main-content {
+    position: relative;
+    padding: 20px;
+}
+.main h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+}
+.main p {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+}
+.main {
+  justify-content: flex-start;
+  padding-left: 8%;
+  text-align: left;
+}
+.main button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
